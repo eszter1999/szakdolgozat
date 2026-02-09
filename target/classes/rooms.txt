@@ -1,0 +1,20 @@
+PE	Nagyterem	36
+PE	Kondi	36
+PE	Focipálya	36
+PE	Röpipálya	36
+CHEM	Kémialabor	36
+PHY	Fizikalabor	36
+BIO	Bioszlabor	36
+IT	Informatika terem1	36
+IT	Informatika terem2	36
+NORMAL	101	36
+NORMAL	102	36
+NORMAL	103	36
+NORMAL	104	36
+NORMAL	105	36
+NORMAL	106	36
+NORMAL	107	36
+NORMAL	108	36
+NORMAL	109	36
+NORMAL	110	30
+NORMAL	111	30
